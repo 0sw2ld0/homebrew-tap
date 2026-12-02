@@ -1,12 +1,12 @@
-# La app de Mac de AlfalfaCode. Este archivo vive en github.com/0sw2ld0/AlfalfaCode
+# La app de Mac de AlfalfaCode. Este archivo vive en github.com/yuntakit/AlfalfaCode
 # (distribucion/homebrew) y se copia al tap 0sw2ld0/homebrew-tap; la versión y la huella
 # las cambia distribucion/actualizar-tap.sh a partir de cada release.
 cask "alfalfacode" do
-  version "0.99.62"
-  sha256 "f814dd5d60052014f50303bf3837245fd46fe1896021ae282fe583f5895f984c"
+  version "0.100.0"
+  sha256 "9671ef87f2a4c8697fb3aefa6d035f06d06254634385c6ddeda3d43951a1b5fe"
 
-  url "https://github.com/0sw2ld0/AlfalfaCode/releases/download/v#{version}/AlfalfaCode-#{version}.dmg",
-      verified: "github.com/0sw2ld0/AlfalfaCode/"
+  url "https://github.com/yuntakit/AlfalfaCode/releases/download/v#{version}/AlfalfaCode-#{version}.dmg",
+      verified: "github.com/yuntakit/AlfalfaCode/"
   name "AlfalfaCode"
   desc "Arnés de agentes de programación: Ollama, OpenAI, Anthropic y modelos gratis"
   homepage "https://alfalfacode.cuycoders.dev"

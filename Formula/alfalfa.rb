@@ -1,4 +1,4 @@
-# La CLI de AlfalfaCode (`alfalfa`). Este archivo vive en github.com/0sw2ld0/AlfalfaCode
+# La CLI de AlfalfaCode (`alfalfa`). Este archivo vive en github.com/yuntakit/AlfalfaCode
 # (distribucion/homebrew) y se copia al tap 0sw2ld0/homebrew-tap; la URL y las huellas las
 # cambia distribucion/actualizar-tap.sh a partir de cada release.
 #
@@ -11,8 +11,8 @@ require "tmpdir"
 class Alfalfa < Formula
   desc "Arnés de agentes de programación: Ollama, OpenAI, Anthropic y modelos gratis"
   homepage "https://alfalfacode.cuycoders.dev"
-  url "https://github.com/0sw2ld0/AlfalfaCode/releases/download/v0.99.62/AlfalfaCode-0.99.62.dmg"
-  sha256 "f814dd5d60052014f50303bf3837245fd46fe1896021ae282fe583f5895f984c"
+  url "https://github.com/yuntakit/AlfalfaCode/releases/download/v0.100.0/AlfalfaCode-0.100.0.dmg"
+  sha256 "9671ef87f2a4c8697fb3aefa6d035f06d06254634385c6ddeda3d43951a1b5fe"
   license "MIT"
 
   livecheck do
@@ -24,8 +24,8 @@ class Alfalfa < Formula
   # release. :any_skip_relocation: Homebrew no reescribe sus binarios (siguen con la firma
   # Developer ID del equipo FZ8TW9AWLE) y no pide las CLT al día, como sí haría `install`.
   bottle do
-    root_url "https://github.com/0sw2ld0/AlfalfaCode/releases/download/v0.99.62"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma: "0a76db9631d345f6bdc0f83dad043ac29c542bf43c5349efec38e1ed99598b84"
+    root_url "https://github.com/yuntakit/AlfalfaCode/releases/download/v0.100.0"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma: "72803c50dc406e050a952424e8318a92e81159cc28a997e95af1886020a57f3c"
   end
 
   depends_on arch: :arm64

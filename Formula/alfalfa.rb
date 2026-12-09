@@ -11,8 +11,8 @@ require "tmpdir"
 class Alfalfa < Formula
   desc "Arnés de agentes de programación: Ollama, OpenAI, Anthropic y modelos gratis"
   homepage "https://alfalfacode.cuycoders.dev"
-  url "https://github.com/yuntakit/AlfalfaCode/releases/download/v0.102.2/AlfalfaCode-0.102.2.dmg"
-  sha256 "49c403a0aba7bbd11e779e7d16e071fc336c28bb4d6bba1334a7ce6d53377bfe"
+  url "https://github.com/yuntakit/AlfalfaCode/releases/download/v0.103.0/AlfalfaCode-0.103.0.dmg"
+  sha256 "909b0abd801f786a85be9ca28bb26318d81068b92e8ab3ef7325617fab37dab2"
   license "MIT"
 
   livecheck do
@@ -24,8 +24,8 @@ class Alfalfa < Formula
   # release. :any_skip_relocation: Homebrew no reescribe sus binarios (siguen con la firma
   # Developer ID del equipo FZ8TW9AWLE) y no pide las CLT al día, como sí haría `install`.
   bottle do
-    root_url "https://github.com/yuntakit/AlfalfaCode/releases/download/v0.102.2"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma: "2304fd17b303804d202d569d62ac9c2b7605b60651a73678f2da355c510b0238"
+    root_url "https://github.com/yuntakit/AlfalfaCode/releases/download/v0.103.0"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma: "e287fd8b72079495c9ab6b937cc5fc1f67b770decb673bc4fffe0ece9fe85f1e"
   end
 
   depends_on arch: :arm64

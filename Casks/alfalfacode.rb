@@ -2,8 +2,8 @@
 # (distribucion/homebrew) y se copia al tap 0sw2ld0/homebrew-tap; la versión y la huella
 # las cambia distribucion/actualizar-tap.sh a partir de cada release.
 cask "alfalfacode" do
-  version "0.104.1"
-  sha256 "39a367df1aae1c0ea32386277d631bfce4cce2c5abfa4ff1adeb10574c9f4dab"
+  version "0.105.0"
+  sha256 "d19a3d3e50d2fa76b669a27264ff0bc842f6316791c62c298eab10dd14b9dc7d"
 
   url "https://github.com/yuntakit/AlfalfaCode/releases/download/v#{version}/AlfalfaCode-#{version}.dmg",
       verified: "github.com/yuntakit/AlfalfaCode/"
